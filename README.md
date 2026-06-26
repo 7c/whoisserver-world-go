@@ -11,6 +11,8 @@ This is a faithful port of the npm package
 parsing behavior, including internationalized domain name (IDN/Punycode)
 handling. The bundled `whoisservers.json` is updated bi-annually from IANA.
 
+> 📖 **[Full TLD overview & stats → docs/overview.md](docs/overview.md)** — every TLD with its WHOIS/RDAP servers, registry, IDN flag, sample domains and dates.
+
 ## Install
 
 ```bash
